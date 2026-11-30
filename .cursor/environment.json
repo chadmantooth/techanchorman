@@ -1,0 +1,4 @@
+{
+  "name": "techanchorman",
+  "install": "[ ! -d '/agent/repos/techanchorman' ] || cd '/agent/repos/techanchorman' || exit $?\npython3 -m pip install --user -r requirements.txt"
+}
